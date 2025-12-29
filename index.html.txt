@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empire of Peace - Story Archive</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Empire of Peace Stories</h1>
+        <p>Gospel-inspired lore and moral tales from 763-781 AU</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="lore/">Lore</a>
+            <a href="#signup">Newsletter</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="story-grid">
+            <h2>Latest Stories</h2>
+            <ul>
+                <li>
+                    <a href="stories/story1.html">
+                        <h3>Story Title 1</h3>
+                        <p>Brief summary (100 words)...</p>
+                        <span class="date">Dec 29, 2025</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="stories/story2.html">
+                        <h3>Story Title 2</h3>
+                        <p>Brief summary...</p>
+                        <span class="date">Dec 22, 2025</span>
+                    </a>
+                </li>
+                <!-- Add more stories here -->
+            </ul>
+        </section>
+
+        <section id="signup" class="newsletter">
+            <h2>Weekly Story Updates</h2>
+            <p>Get new stories delivered to your inbox each week.</p>
+            <!-- Embed Substack form here (see step below) -->
+            <iframe src="https://midnightmanagers.substack.com/embed" width="480" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+</body>
+</html>
